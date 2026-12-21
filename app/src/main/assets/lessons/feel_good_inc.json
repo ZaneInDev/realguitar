@@ -1,0 +1,144 @@
+{
+    "app": "real_guitar",
+    "id": 29,
+    "date": "2024-01-01-00-00",
+    "difficulty": 1,
+    "genre": "#pop_edm#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 69,
+    "name": "Feel Good Inc",
+    "notes": [
+        {
+            "time": 0,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 621,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 864,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 1065,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 1469,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 1881,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 3469,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 4108,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 4343,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 4577,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 4981,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 5419,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 6975,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 7631,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 7859,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 8077,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 8498,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 8909,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 10456,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 11111,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 11346,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 11589,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 11993,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 12405,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 13892,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=IWP-S7uHauY",
+    "url_thumbnail": "lesson_feelgoodinc.png"
+}

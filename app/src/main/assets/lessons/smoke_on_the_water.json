@@ -1,0 +1,264 @@
+{
+    "app": "real_guitar",
+    "id": 89,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 115,
+    "name": "Smoke On The Water",
+    "notes": [
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 520,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 520,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 1040,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 1040,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 1820,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 1820,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2340,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 2340,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 2860,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 2860,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 3120,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 3120,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 4160,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 4160,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4680,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 4680,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 5200,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 5200,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 5980,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 5980,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 6500,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 6500,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 8190,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 8190,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 8710,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 8710,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 9230,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 9230,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 10010,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 10010,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 10530,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 10530,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 11050,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 11050,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 11310,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 11310,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 12350,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 12350,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 12870,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 12870,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 13390,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 13390,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 14170,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 14170,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 14690,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 14690,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 16510,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=yOm-FTQxP4k",
+    "url_thumbnail": "lesson_deeppurple.png"
+}

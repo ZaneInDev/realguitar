@@ -1,0 +1,334 @@
+{
+    "app": "real_guitar",
+    "id": 75,
+    "date": "2024-01-01-00-00",
+    "difficulty": 5,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 110,
+    "name": "Capriche 5",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 136,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 272,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 408,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 544,
+            "note": 6,
+            "fret": 7
+        },
+        {
+            "time": 680,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 816,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 952,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 1088,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 1224,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 1360,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 1496,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 1632,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 1768,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 1904,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 2040,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 2176,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 2312,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 2448,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 2584,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 2720,
+            "note": 6,
+            "fret": 7
+        },
+        {
+            "time": 2856,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2992,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 3128,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 3264,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 3400,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 3536,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 3672,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 3808,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 3944,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 4080,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 4216,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 4352,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 4488,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 4624,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 4760,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 4896,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 5032,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 5168,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 5304,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 5440,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 5576,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 5712,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 5848,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 5984,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 6120,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 6256,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 6392,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 6528,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 6664,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 6800,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 6936,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 7072,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 7208,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 7344,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 7480,
+            "note": 4,
+            "fret": 1
+        },
+        {
+            "time": 7616,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 7752,
+            "note": 3,
+            "fret": 1
+        },
+        {
+            "time": 7888,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 8024,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 8160,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 8704,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 8296,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=W8eLwGw0KEs",
+    "url_thumbnail": "lesson_capriche5.png"
+}

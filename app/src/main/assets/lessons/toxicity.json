@@ -1,0 +1,274 @@
+{
+    "app": "real_guitar",
+    "id": 68,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 4,
+    "bpm": 116,
+    "name": "Toxicity",
+    "notes": [
+        {
+            "time": 0,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 258,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 516,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 774,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 1032,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 1290,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 1548,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 1806,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 2064,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 2322,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 2580,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 2838,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 3096,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 3354,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 3612,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 3870,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 4128,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 4386,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 4644,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 4902,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 5160,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 5418,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 5676,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 5934,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 6192,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 6450,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 6708,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 6966,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 7224,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 7482,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 7740,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 7998,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 8256,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 8514,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 8772,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 9030,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 9288,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 9546,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 9804,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 10062,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 10320,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 10578,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 10836,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 11094,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 11352,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 11610,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 11868,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 12126,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 12384,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 12384,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 13000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=2Ribn28IAwM",
+    "url_thumbnail": "lesson_systemofdown.png"
+}

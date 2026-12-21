@@ -1,0 +1,194 @@
+{
+    "app": "real_guitar",
+    "id": 16,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#pop_edm#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 150,
+    "name": "Beat It",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 430,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 675,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 860,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 1075,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 1720,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 2150,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 2365,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 2795,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 3440,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 3870,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 4085,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 4300,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 4515,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 5160,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 5590,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 5805,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 6880,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7310,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 7525,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 7740,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 7955,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 8600,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 9030,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 9245,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 9675,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 10320,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 10750,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 10965,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 11180,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 11395,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 12040,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 12470,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 12685,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 13975,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=5-nO0ytjKsQ",
+    "url_thumbnail": "lesson_michaeljackson.png"
+}

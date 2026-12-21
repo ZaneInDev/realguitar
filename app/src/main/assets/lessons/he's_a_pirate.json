@@ -1,0 +1,484 @@
+{
+    "app": "real_guitar",
+    "id": 7,
+    "date": "2024-01-01-00-00",
+    "difficulty": 5,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 3,
+    "kit": 0,
+    "bpm": 93,
+    "name": "He's A Pirate",
+    "notes": [
+        {
+            "time": 0,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 215,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 430,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 430,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 860,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 1075,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 1290,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 1505,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 1720,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 1720,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 2150,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 2365,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 2580,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 2795,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 3010,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 3010,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 3440,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 3655,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 3870,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 4085,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 4300,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 4300,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4730,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 4945,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 5160,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 5375,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 5590,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 5590,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 6020,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 6235,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 6450,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 6665,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 6880,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 6880,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 7310,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 7525,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 7740,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 7955,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 8170,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 8170,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 8600,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 8815,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 9030,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 9245,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 9460,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 9460,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 10320,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 10535,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 10750,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 10750,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 11180,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 11395,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 11610,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 11825,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 12040,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 12040,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 12470,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 12685,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 12900,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 13115,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 13330,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 13330,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 13760,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 13975,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 14190,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 14405,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 14620,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 14620,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 15050,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 15265,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 15480,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 15695,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 15910,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 15910,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 16340,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 16555,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 16770,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 16985,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 17200,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 17200,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 17630,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 17845,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 18060,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 18275,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 18490,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 18490,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 18920,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 19135,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 19350,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 19565,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 19780,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 19780,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 20000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=zddae_zYPeA",
+    "url_thumbnail": "lesson_piratesofthecaribbean.png"
+}

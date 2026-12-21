@@ -1,0 +1,184 @@
+{
+    "app": "real_guitar",
+    "id": 50,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#world#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 0,
+    "bpm": 56,
+    "name": "Redemption Song",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 882,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 1078,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 1666,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 2254,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 2842,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 3430,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 4018,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 4606,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 5488,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 5782,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 6076,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 6958,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 7252,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 7546,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 8134,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 9225,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 10107,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 10303,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 10891,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 11479,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 12067,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 12655,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 13243,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 13831,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 14713,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 15007,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 15301,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 16183,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 16477,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 16771,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 17359,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 18000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=dn8Yy9dwpgg",
+    "url_thumbnail": "lesson_bobmarley.png"
+}

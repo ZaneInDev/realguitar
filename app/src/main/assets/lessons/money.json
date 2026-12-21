@@ -1,0 +1,189 @@
+{
+    "app": "real_guitar",
+    "id": 12,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 1,
+    "bpm": 120,
+    "name": "Money",
+    "notes": [
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 500,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 875,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 1000,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 1500,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 2000,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 2500,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 3000,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 3500,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 4000,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 4375,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 4500,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 5000,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 5500,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 6000,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 6500,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 7000,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 7500,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 7875,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 8000,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 8500,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 9000,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 9500,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 10000,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 10500,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 11000,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 11375,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 11500,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 12000,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 12500,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 13000,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 13500,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 14000,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 14500,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=c8JzX-syRH8",
+    "url_thumbnail": "lesson_pinkfloyd.png"
+}

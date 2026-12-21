@@ -1,0 +1,189 @@
+{
+    "app": "real_guitar",
+    "id": 93,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 0,
+    "kit": 1,
+    "bpm": 72,
+    "name": "Stairway to Heaven",
+    "notes": [
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 416,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 832,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 1248,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 1664,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 1664,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 2080,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 2496,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 2912,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 3328,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 3328,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 3744,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 4160,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 4576,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 4992,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 4992,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 5408,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 5824,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 6240,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 6656,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 6656,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 7072,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 7488,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 7904,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 8737,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 9153,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 9569,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 9985,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 9985,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 10401,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 10401,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 10817,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 10817,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 11000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=gV1uARO1sVg",
+    "url_thumbnail": "lesson_stairwaytoheaven.png"
+}

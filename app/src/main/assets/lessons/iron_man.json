@@ -1,0 +1,164 @@
+{
+    "app": "real_guitar",
+    "id": 64,
+    "date": "2024-01-01-00-00",
+    "difficulty": 1,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 77,
+    "name": "Iron Man",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 779,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 1558,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 1948,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 2338,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 3117,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 3312,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 3507,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 3702,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 3897,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4287,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 4677,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 5067,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 5457,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 6236,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 7015,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 7794,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 8184,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 8574,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 9353,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 9548,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 9743,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 9938,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 10133,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 10523,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 10913,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 11303,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 11693,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 12083,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=766MkemkvGg",
+    "url_thumbnail": "lesson_blacksabbath.png"
+}

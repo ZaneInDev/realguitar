@@ -1,0 +1,239 @@
+{
+    "app": "real_guitar",
+    "id": 79,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 1,
+    "bpm": 80,
+    "name": "Dream On",
+    "notes": [
+        {
+            "time": 0,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 0,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 375,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 750,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 750,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 1125,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 1500,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 1500,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 1875,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 2250,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 2250,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 2625,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 3000,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 3000,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 3750,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 3750,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 4125,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 4500,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 4500,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 4875,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 5250,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 5250,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 5625,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 6000,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 6000,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 6375,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 6750,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 6750,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 7125,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 7500,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 7500,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 7875,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 8250,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 8250,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 8625,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 9000,
+            "note": 1,
+            "fret": 8
+        },
+        {
+            "time": 9000,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 9375,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 9750,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 9750,
+            "note": 1,
+            "fret": 8
+        },
+        {
+            "time": 10125,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 10500,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 10500,
+            "note": 1,
+            "fret": 8
+        },
+        {
+            "time": 12000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=rybWfV_OlXU",
+    "url_thumbnail": "lesson_aerosmith.png"
+}

@@ -1,0 +1,10 @@
+{
+    "kit" : {
+        "id" : 1,
+        "name" : "Clean",
+        "genre": "clean",
+        "picker_category": "pop",
+        "util_name" : "clean",
+        "is_power_chords" : false
+    }
+}

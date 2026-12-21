@@ -1,0 +1,394 @@
+{
+    "app": "real_guitar",
+    "id": 22,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 0,
+    "bpm": 105,
+    "name": "Tarantella",
+    "notes": [
+        {
+            "time": 0,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 344,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 570,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 906,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 1116,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 1428,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 1662,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 2210,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 2571,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 2798,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 3184,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 3395,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 3579,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 3731,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 3957,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 4908,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 5109,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 5445,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 5647,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 5823,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 6000,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 6226,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 6622,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 6806,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 6966,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 7143,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 7370,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 7723,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 7916,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 8110,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 8286,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 8480,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 9413,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 9605,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 9797,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 9989,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 10181,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 10373,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 10565,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 10757,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 10949,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 11141,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 11333,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 11525,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 11717,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 11909,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 12101,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 12293,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 12485,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 12677,
+            "note": 3,
+            "fret": 1
+        },
+        {
+            "time": 12869,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 13061,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 13253,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 14118,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 14310,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 14502,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 14694,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 14886,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 15078,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 15270,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 15462,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 15654,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 15846,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 16038,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 16230,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 16422,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 16614,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 16806,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 16998,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 17190,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 17382,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 17574,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 17766,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 17958,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 19000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=9N4pVdGij4U",
+    "url_thumbnail": "lesson_tarrentela.png"
+}

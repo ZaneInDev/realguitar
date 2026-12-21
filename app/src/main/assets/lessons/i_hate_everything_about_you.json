@@ -1,0 +1,269 @@
+{
+    "app": "real_guitar",
+    "id": 33,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 3,
+    "kit": 1,
+    "bpm": 92,
+    "name": "I Hate Everything About You",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 326,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 326,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 652,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 652,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 1141,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 1304,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 1630,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 1630,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 1956,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 1956,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 2445,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2608,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 2934,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 2934,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 3260,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 3260,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 3749,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 3912,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 4238,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 4238,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 4564,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 4564,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 5053,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 5216,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 5542,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 5542,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 5868,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 5868,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 6357,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 6520,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 6846,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 6846,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 7172,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 7172,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 7661,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7824,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 8150,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 8150,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 8476,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 8476,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 8965,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 9128,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 9454,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 9454,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 9780,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 9780,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 10269,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 10432,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 10600,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=iGeyDioA_84",
+    "url_thumbnail": "lesson_threedaysgrace.png"
+}

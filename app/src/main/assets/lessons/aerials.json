@@ -1,0 +1,309 @@
+{
+    "app": "real_guitar",
+    "id": 78,
+    "date": "2024-01-01-00-00",
+    "difficulty": 4,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 0,
+    "kit": 4,
+    "bpm": 80,
+    "name": "Aerials",
+    "notes": [
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 188,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 376,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 564,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 752,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 940,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 1128,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 1316,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 1504,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 1692,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 1880,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 2068,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 2256,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 2444,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 2632,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 2820,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 3008,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 3196,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 3384,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 3572,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 3760,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 3948,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 4136,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4324,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 4512,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 4700,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4888,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 5076,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 5264,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 5452,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 5640,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 5828,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 6016,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 6204,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 6392,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 6580,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 6768,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 6956,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 7144,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 7332,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 7520,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 7708,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 7896,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 8084,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 8272,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 8460,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 8648,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 8836,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 9024,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 9212,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 9400,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 9588,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 9776,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 9964,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 10152,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 10340,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 10528,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 10700,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=PrOmzkcI3cU",
+    "url_thumbnail": "lesson_systemofdown.png"
+}

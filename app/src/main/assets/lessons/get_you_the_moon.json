@@ -1,0 +1,84 @@
+{
+    "app": "real_guitar",
+    "id": 13,
+    "date": "2024-01-01-00-00",
+    "difficulty": 1,
+    "genre": "#pop_edm#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 0,
+    "kit": 0,
+    "bpm": 60,
+    "name": "Get You The Moon",
+    "notes": [
+        {
+            "time": 0,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 2000,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 2000,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 4000,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 4000,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 8000,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 8000,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 10000,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 10000,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 12000,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 12000,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 13000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=ebwM1CTTmNY",
+    "url_thumbnail": "lesson_getyouthemoon.png"
+}

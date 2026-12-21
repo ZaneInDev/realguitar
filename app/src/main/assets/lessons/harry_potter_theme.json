@@ -1,0 +1,254 @@
+{
+    "app": "real_guitar",
+    "id": 23,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 0,
+    "kit": 0,
+    "bpm": 40,
+    "name": "Harry Potter Theme",
+    "notes": [
+        {
+            "time": 0,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 500,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 500,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 1250,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 1500,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 2000,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 2000,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 3000,
+            "note": 1,
+            "fret": 7
+        },
+        {
+            "time": 3500,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 3500,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 5000,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 5000,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 6500,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 6500,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 7250,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 7500,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 8000,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 8000,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 9000,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 9500,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 9500,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 10500,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 11000,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 12000,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 12500,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 12500,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 13250,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 13500,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 14000,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 14000,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 15000,
+            "note": 1,
+            "fret": 7
+        },
+        {
+            "time": 15500,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 15500,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 17000,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 17000,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 18500,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 18500,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 19250,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 19500,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 20000,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 20000,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 21000,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 21500,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 21500,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 22500,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 23000,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 24000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=Jz1_ezcqUUs",
+    "url_thumbnail": "lesson_harrypotter.png"
+}

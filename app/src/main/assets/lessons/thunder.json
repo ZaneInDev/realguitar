@@ -1,0 +1,189 @@
+{
+    "app": "real_guitar",
+    "id": 20,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 85,
+    "name": "Thunder",
+    "notes": [
+        {
+            "time": 0,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 176,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 352,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 704,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 1410,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 1586,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 1762,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 2115,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 2821,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 2997,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 3173,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 3525,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 4231,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 4407,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 4583,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 4935,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 5641,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 5817,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 5993,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 6345,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 7051,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 7227,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 7403,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 7755,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 8461,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 8637,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 8813,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 9165,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 9517,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 9869,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 10221,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 10397,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 10928,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 12000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=q-0FgRjGtnM",
+    "url_thumbnail": "lesson_thunder.png"
+}

@@ -1,0 +1,309 @@
+{
+    "app": "real_guitar",
+    "id": 11,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 116,
+    "name": "Cowboys from Hell",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 129,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 258,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 387,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 516,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 645,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 774,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 903,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 1032,
+            "note": 6,
+            "fret": 6
+        },
+        {
+            "time": 1161,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 1290,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 1419,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 1548,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 1677,
+            "note": 6,
+            "fret": 6
+        },
+        {
+            "time": 1806,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2065,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2194,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 2323,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2452,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 2581,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 2710,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 2839,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 2968,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 3097,
+            "note": 6,
+            "fret": 6
+        },
+        {
+            "time": 3226,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 3355,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 3484,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 3613,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 3742,
+            "note": 6,
+            "fret": 6
+        },
+        {
+            "time": 3871,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4130,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4259,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 4388,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4517,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 4646,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 4775,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 4904,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 5033,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 5162,
+            "note": 6,
+            "fret": 6
+        },
+        {
+            "time": 5291,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 5420,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 5549,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 5678,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 5807,
+            "note": 6,
+            "fret": 6
+        },
+        {
+            "time": 5936,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 6195,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 6324,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 6453,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 6582,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 6711,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 6840,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 6969,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 7098,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 7227,
+            "note": 6,
+            "fret": 6
+        },
+        {
+            "time": 7356,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 7485,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 7614,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7743,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=G9IcswULrKM",
+    "url_thumbnail": "lesson_pantera.png"
+}

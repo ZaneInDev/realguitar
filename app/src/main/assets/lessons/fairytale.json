@@ -1,0 +1,464 @@
+{
+    "app": "real_guitar",
+    "id": 59,
+    "date": "2024-01-01-00-00",
+    "difficulty": 5,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 0,
+    "kit": 0,
+    "bpm": 80,
+    "name": "Fairytale",
+    "notes": [
+        {
+            "time": 0,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 375,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 750,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 750,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 1125,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 1500,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 2250,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 2625,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 3000,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 3000,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 3375,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 3750,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 4500,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 4875,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 5250,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 5250,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 5625,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 6000,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 6375,
+            "note": 1,
+            "fret": 8
+        },
+        {
+            "time": 6750,
+            "note": 1,
+            "fret": 7
+        },
+        {
+            "time": 7312,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 7500,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 7500,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7875,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 8250,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 9000,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 9375,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 9750,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 9750,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 10125,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 10500,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 11250,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 12000,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 12000,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 12375,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 12750,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 13500,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 14250,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 14250,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 14625,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 15000,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 15375,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 15750,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 16125,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 16500,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 16500,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 16875,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 17247,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 17997,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 18372,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 18747,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 18747,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 19122,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 19497,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 20247,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 20622,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 20997,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 20997,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 21372,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 21747,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 22497,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 22872,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 23247,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 23247,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 23622,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 23997,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 24372,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 24747,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 25309,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 25497,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 25497,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 25872,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 26247,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 26997,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 27372,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 27747,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 27747,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 28122,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 28497,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 29247,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 29997,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 29997,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 30372,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 30747,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 31497,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 31872,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 32247,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 32247,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 32500,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=HysRoLe51ac",
+    "url_thumbnail": "lesson_shrek.png"
+}

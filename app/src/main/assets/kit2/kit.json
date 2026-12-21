@@ -1,0 +1,10 @@
+{
+    "kit" : {
+        "id" : 2,
+        "name" : "Distortion",
+        "genre": "distortion",
+        "picker_category": "metal",
+        "util_name" : "distortion",
+        "is_power_chords" : true
+    }
+}

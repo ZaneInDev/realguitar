@@ -1,0 +1,249 @@
+{
+    "app": "real_guitar",
+    "id": 10,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 71,
+    "name": "Symphony of Destruction",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 211,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 422,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 633,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 633,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 844,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 844,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 1266,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 1266,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 2321,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 2321,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 2532,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2532,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 2954,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2954,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 3376,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 3587,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 3798,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 4009,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 4009,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 4220,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4220,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 4642,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 4642,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7385,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 7385,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 7596,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 7596,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 8018,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 8018,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 9073,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 9073,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 9284,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 9284,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 9706,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 9706,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 10128,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 10339,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 10550,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 10761,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 10761,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 10972,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 10972,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 11394,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 11394,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 14137,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=yE2JYXoIrkc",
+    "url_thumbnail": "lesson_megadeth.png"
+}

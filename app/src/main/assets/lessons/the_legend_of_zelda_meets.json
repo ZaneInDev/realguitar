@@ -1,0 +1,534 @@
+{
+    "app": "real_guitar",
+    "id": 44,
+    "date": "2024-01-01-00-00",
+    "difficulty": 5,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 0,
+    "kit": 0,
+    "bpm": 100,
+    "name": "The Legend Of Zelda Meets",
+    "notes": [
+        {
+            "time": 0,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 600,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 1200,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 1500,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 1800,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 2100,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 2400,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 2400,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 2550,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 2700,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 3000,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 3600,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 4800,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 4800,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 5400,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 6000,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 6300,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 6600,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 6900,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 7200,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 7200,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7350,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 7500,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 7800,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 8400,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 9600,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 9600,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 9900,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 10050,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 10200,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 10500,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 10650,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 10800,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 11100,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 11250,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 11400,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 11700,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 12000,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 12000,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 12300,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 12450,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 12600,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 12900,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 13050,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 13200,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 13500,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 13650,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 13800,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 14100,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 14400,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 14400,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 14700,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 14850,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 15000,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 15000,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 15300,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 15450,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 15600,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 15900,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 16200,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 16200,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 16350,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 16500,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 16650,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 16800,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 16800,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 17100,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 17400,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 17550,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 17700,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 17850,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 18000,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 18000,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 18300,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 18450,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 18600,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 18900,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 19200,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 19200,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 19500,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 19650,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 19800,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 19800,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 20100,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 20250,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 20400,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 20700,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 21000,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 21000,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 21150,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 21300,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 21450,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 21600,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 21600,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 21900,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 22200,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 22350,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 22500,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 22650,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 22800,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 22800,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 22900,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=Uy6jaTdkIKw",
+    "url_thumbnail": "lesson_zelda.png"
+}

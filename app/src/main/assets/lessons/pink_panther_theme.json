@@ -1,0 +1,219 @@
+{
+    "app": "real_guitar",
+    "id": 47,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 4,
+    "bpm": 117,
+    "name": "Pink Panther Theme",
+    "notes": [
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 128,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 512,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 640,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 1536,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 1664,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 2560,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2688,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 3072,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 3200,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 3584,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 3712,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 4096,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 4224,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 4608,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 4736,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 5930,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 6100,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 6270,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 6440,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 6610,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 6952,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 7978,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 8106,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 8490,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 8618,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 9514,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 9642,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 10538,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 10666,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 11050,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 11178,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 11562,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 11690,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 12074,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 12202,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 12586,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 12714,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 14766,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 15000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=7uvHWcGdBgE",
+    "url_thumbnail": "lesson_pinkpanther.png"
+}

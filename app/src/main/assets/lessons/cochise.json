@@ -1,0 +1,269 @@
+{
+    "app": "real_guitar",
+    "id": 55,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 90,
+    "name": "Cochise",
+    "notes": [
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 332,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 498,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 664,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 830,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 996,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 1162,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 1494,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 1992,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2158,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 2324,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 2490,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 2656,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 2988,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 3154,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 3320,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 3486,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 3652,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 3818,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4150,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 4648,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4814,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 4980,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 5146,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 5312,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 5644,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 5810,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 5976,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 6142,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 6308,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 6474,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 6806,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 7304,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 7470,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 7636,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 7802,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 7968,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 8300,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 8466,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 8632,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 8798,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 8964,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 9130,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 9462,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 9960,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 10126,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 10292,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 10458,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 10624,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 11000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=nopn5zIpYEk",
+    "url_thumbnail": "lesson_audioslave.png"
+}

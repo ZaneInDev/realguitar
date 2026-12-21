@@ -1,0 +1,154 @@
+{
+    "app": "real_guitar",
+    "id": 32,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#pop_edm#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 95,
+    "name": "Hold The Line",
+    "notes": [
+        {
+            "time": 0,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 0,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 1264,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 1264,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 1685,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 1685,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 2106,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2106,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 2527,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 2527,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 5055,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 5055,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 6319,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 6319,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 6740,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 6740,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 7161,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 7161,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 7582,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 7582,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 8846,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 9267,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 9688,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 10109,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 11373,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 11373,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 12000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=9hf3NJTpYZk",
+    "url_thumbnail": "lesson_toto.png"
+}

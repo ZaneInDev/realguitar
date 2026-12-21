@@ -1,0 +1,174 @@
+{
+    "app": "real_guitar",
+    "id": 1,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 1,
+    "bpm": 120,
+    "name": "Come As You Are",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 250,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 500,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 750,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 1250,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 1500,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 1750,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 2000,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 2250,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 2500,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 2750,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 3250,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 3500,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4000,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4250,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4500,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 4750,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 5250,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 5500,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 5750,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 6000,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 6250,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 6500,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 6750,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7250,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 7500,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 8000,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 8250,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 8500,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 8750,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 9250,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=ZD3GM7tUQ2s",
+    "url_thumbnail": "lesson_nirvana.png"
+}

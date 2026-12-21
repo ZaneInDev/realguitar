@@ -1,0 +1,189 @@
+{
+    "app": "real_guitar",
+    "id": 24,
+    "date": "2024-01-01-00-00",
+    "difficulty": 5,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 142,
+    "name": "Slither",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 211,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 422,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 633,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 844,
+            "note": 6,
+            "fret": 6
+        },
+        {
+            "time": 1055,
+            "note": 6,
+            "fret": 7
+        },
+        {
+            "time": 1266,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 1477,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 1688,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 1899,
+            "note": 6,
+            "fret": 6
+        },
+        {
+            "time": 2110,
+            "note": 6,
+            "fret": 7
+        },
+        {
+            "time": 2321,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2532,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 2743,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2954,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 3165,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 3376,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 3587,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 3798,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 4009,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4220,
+            "note": 6,
+            "fret": 6
+        },
+        {
+            "time": 4431,
+            "note": 6,
+            "fret": 7
+        },
+        {
+            "time": 4642,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4853,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 5094,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 5275,
+            "note": 6,
+            "fret": 6
+        },
+        {
+            "time": 5486,
+            "note": 6,
+            "fret": 7
+        },
+        {
+            "time": 5697,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 5908,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 6119,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 6330,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 6541,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 6752,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7640,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=w4R4eMDW1-Y",
+    "url_thumbnail": "lesson_velvetrevolver.png"
+}

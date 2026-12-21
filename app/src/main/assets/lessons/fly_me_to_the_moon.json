@@ -1,0 +1,154 @@
+{
+    "app": "real_guitar",
+    "id": 6,
+    "date": "2024-01-01-00-00",
+    "difficulty": 1,
+    "genre": "#pop_edm#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 0,
+    "kit": 0,
+    "bpm": 60,
+    "name": "Fly Me To The Moon",
+    "notes": [
+        {
+            "time": 0,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 750,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 1000,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 1250,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 1750,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 2750,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 3000,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 3500,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 4000,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 4750,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 5000,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 5250,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 5750,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 7750,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 8500,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 8750,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 9000,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 9500,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 10500,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 10750,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 11250,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 11750,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 12500,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 12750,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 13000,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 13500,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 15500,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=6KMhNBOiZSI",
+    "url_thumbnail": "lesson_franksinatra.png"
+}

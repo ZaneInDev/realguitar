@@ -1,0 +1,214 @@
+{
+    "app": "real_guitar",
+    "id": 80,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 1,
+    "bpm": 86,
+    "name": "The Departed Theme",
+    "notes": [
+        {
+            "time": 0,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 349,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 523,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 873,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 1047,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 1221,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 1395,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 1569,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 1743,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 1917,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 2091,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 2440,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 2614,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 2964,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 3138,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 3312,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 3486,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 3660,
+            "note": 1,
+            "fret": 7
+        },
+        {
+            "time": 4183,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 4533,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 4707,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 5056,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 5230,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 5404,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 5578,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 5752,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 5926,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 6100,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 6274,
+            "note": 1,
+            "fret": 7
+        },
+        {
+            "time": 6448,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 6622,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 6796,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 6970,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 7144,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 7318,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 7492,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 7666,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 7840,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 7900,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=DYUFE-MFSfw",
+    "url_thumbnail": "lesson_thedeparted.png"
+}

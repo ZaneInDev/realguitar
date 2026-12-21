@@ -1,0 +1,304 @@
+{
+    "app": "real_guitar",
+    "id": 57,
+    "date": "2024-01-01-00-00",
+    "difficulty": 1,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 125,
+    "name": "Killing In The Name Of",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 360,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 720,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 960,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 1200,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 1440,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 1680,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 1920,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2280,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2640,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2880,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 3120,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 3360,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 3600,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 3840,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4200,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4560,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4800,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 5040,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 5280,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 5520,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 5760,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 6120,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 6480,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 6720,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 6960,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 7200,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 7440,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 7680,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 8040,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 8400,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 8640,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 8880,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 9120,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 9360,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 9600,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 9960,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 10320,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 10560,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 10800,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 11040,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 11280,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 11520,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 11880,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 12240,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 12480,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 12720,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 12960,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 13200,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 13440,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 13800,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 14160,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 14400,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 14640,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 14880,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 15120,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 15360,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=sGLz1jgRvoY",
+    "url_thumbnail": "lesson_rageagainstthemachine.png"
+}

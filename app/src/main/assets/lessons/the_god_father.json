@@ -1,0 +1,469 @@
+{
+    "app": "real_guitar",
+    "id": 84,
+    "date": "2024-01-01-00-00",
+    "difficulty": 5,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 0,
+    "kit": 0,
+    "bpm": 70,
+    "name": "The God Father",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 428,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 856,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 1284,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 1712,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 1712,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 2140,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 2568,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 2996,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 3424,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 3424,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 3852,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 3852,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 4280,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 4280,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 4708,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 4708,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 5136,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 5136,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 5564,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 5992,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 6420,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 6848,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 6848,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7276,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 7704,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 7704,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 8132,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 8560,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 8560,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 8988,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 9416,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 9416,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 9844,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 10272,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 10272,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 10700,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 10700,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 11128,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 11128,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 11556,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 11984,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 11984,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 12412,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 12840,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 13268,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 13696,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 13696,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 14124,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 14552,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 14980,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 15408,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 15836,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 16264,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 16692,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 17120,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 17120,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 17548,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 17976,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 18404,
+            "note": 4,
+            "fret": 1
+        },
+        {
+            "time": 18832,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 19260,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 19688,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 20116,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 20544,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 20544,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 20972,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 21400,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 21828,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 22256,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 22684,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 23112,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 23540,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 23968,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 23968,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 24396,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 24824,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 25252,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 25680,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 25680,
+            "note": 4,
+            "fret": 1
+        },
+        {
+            "time": 26108,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 26536,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 26964,
+            "note": 4,
+            "fret": 1
+        },
+        {
+            "time": 27392,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 27392,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 27820,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 28248,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 28676,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 29104,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 29532,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=PVM4TUFtUy0",
+    "url_thumbnail": "lesson_thegodfather.png"
+}

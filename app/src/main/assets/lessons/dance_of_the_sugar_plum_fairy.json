@@ -1,0 +1,224 @@
+{
+    "app": "real_guitar",
+    "id": 74,
+    "date": "2024-01-01-00-00",
+    "difficulty": 1,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 0,
+    "bpm": 115,
+    "name": "Dance of the Sugar Plum Fairy",
+    "notes": [
+        {
+            "time": 0,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 260,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 520,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 1041,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 1562,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 2083,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 2604,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 2864,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 3124,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 3645,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 3905,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 4165,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 4686,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 4946,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 5206,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 5727,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 5987,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 6247,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 6507,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 6767,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 7809,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 8069,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 8329,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 8850,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 9371,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 9892,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 10413,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 10673,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 10933,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 11454,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 11714,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 11974,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 12495,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 12755,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 13015,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 13536,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 13796,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 14056,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 14316,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 14576,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 15618,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=hvrdI1oVkQk",
+    "url_thumbnail": "lesson_tchaikovskyt.png"
+}

@@ -1,0 +1,224 @@
+{
+    "app": "real_guitar",
+    "id": 26,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 3,
+    "kit": 0,
+    "bpm": 104,
+    "name": "The Lord of the Rings",
+    "notes": [
+        {
+            "time": 0,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 144,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 336,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 912,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 1488,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 2352,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 2496,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 2640,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 2832,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 4560,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 4704,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 4896,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 5472,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 6048,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 6912,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 7200,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 8064,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 8256,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 8400,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 9264,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 9456,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 9600,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 10176,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 10752,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 11328,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 11520,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 11664,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 11952,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 13680,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 13824,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 14016,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 14880,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 15744,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 16320,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 17184,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 17328,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 17520,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 18384,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 18528,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 18672,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 20976,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=Bynboq6nBQ0",
+    "url_thumbnail": "lesson_lor.png"
+}

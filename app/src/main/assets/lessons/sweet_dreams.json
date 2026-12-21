@@ -1,0 +1,349 @@
+{
+    "app": "real_guitar",
+    "id": 85,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 92,
+    "name": "Sweet Dreams",
+    "notes": [
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 326,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 652,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 978,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 1304,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 1630,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 1956,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 2282,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 2608,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 2934,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 3260,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 3586,
+            "note": 5,
+            "fret": 8
+        },
+        {
+            "time": 3912,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 4238,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 4564,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4890,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 5216,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 5542,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 5868,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 6194,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 6520,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 6846,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 7172,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 7498,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 7824,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 8150,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 8476,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 8802,
+            "note": 5,
+            "fret": 8
+        },
+        {
+            "time": 9128,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 9454,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 9780,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 10106,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 10432,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 10758,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 11084,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 11410,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 11736,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 12062,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 12388,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 12714,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 13040,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 13366,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 13692,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 14018,
+            "note": 5,
+            "fret": 8
+        },
+        {
+            "time": 14344,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 14670,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 14996,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 15322,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 15648,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 15974,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 16300,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 16626,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 16952,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 17278,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 17604,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 17930,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 18256,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 18582,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 18908,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 19234,
+            "note": 5,
+            "fret": 8
+        },
+        {
+            "time": 19560,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 19886,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 20212,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 20538,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 20864,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 21000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=E6vH9D40cg4",
+    "url_thumbnail": "lesson_aerosmith.png"
+}

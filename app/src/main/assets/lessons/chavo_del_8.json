@@ -1,0 +1,449 @@
+{
+    "app": "real_guitar",
+    "id": 83,
+    "date": "2024-01-01-00-00",
+    "difficulty": 5,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 0,
+    "kit": 0,
+    "bpm": 80,
+    "name": "Chavo Del 8",
+    "notes": [
+        {
+            "time": 0,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 0,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 375,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 750,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 1125,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 1500,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 1500,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 2250,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 2250,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 2437,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 2812,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 2999,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 2999,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 3749,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 4499,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 5249,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 5436,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 5623,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 5810,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 5997,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 5997,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 6372,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 6747,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 7122,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 7497,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 7497,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 8247,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 8247,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 8434,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 8809,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 8996,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 8996,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 9371,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 9371,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 9746,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 9746,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 10121,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 10121,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 10496,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 10496,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 10871,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 10871,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 11246,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 11246,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 11621,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 11808,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 11995,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 11995,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 12370,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 12745,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 13120,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 13495,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 13495,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 14245,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 14620,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 14807,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 14994,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 14994,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 15369,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 15744,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 15744,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 16119,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 16119,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 16869,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 17619,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 17806,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 17993,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 17993,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 18368,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 18743,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 19118,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 19493,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 19493,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 20243,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 20243,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 20430,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 20617,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 20992,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 20992,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 21742,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 21742,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 22117,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 22117,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 22492,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 22492,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 22867,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=SCSl99Gnr_Y",
+    "url_thumbnail": "lesson_chavodel8.png"
+}

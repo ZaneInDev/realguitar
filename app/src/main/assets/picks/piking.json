@@ -1,0 +1,1380 @@
+[
+    {
+        "id": 0,
+        "name": "Pedal Test",
+        "notes": [
+            {
+                "string": 6,
+                "time": 0
+            },
+            {
+                "string": 6,
+                "time": 2000
+            },
+            {
+                "string": 0,
+                "time": 4000
+            }
+        ]
+    },
+    {
+        "id": 1,
+        "name": "Acoustic 1",
+        "notes": [
+            {
+                "time": 0,
+                "string": 6
+            },
+            {
+                "time": 250,
+                "string": 3
+            },
+            {
+                "time": 500,
+                "string": 2
+            },
+            {
+                "time": 750,
+                "string": 3
+            },
+            {
+                "time": 1000,
+                "string": 1
+            },
+            {
+                "time": 1250,
+                "string": 3
+            },
+            {
+                "time": 1500,
+                "string": 2
+            },
+            {
+                "time": 1750,
+                "string": 3
+            },
+            {
+                "time": 2000,
+                "string": 5
+            },
+            {
+                "time": 2250,
+                "string": 3
+            },
+            {
+                "time": 2500,
+                "string": 2
+            },
+            {
+                "time": 2750,
+                "string": 3
+            },
+            {
+                "time": 3000,
+                "string": 1
+            },
+            {
+                "time": 3250,
+                "string": 3
+            },
+            {
+                "time": 3500,
+                "string": 2
+            },
+            {
+                "time": 3750,
+                "string": 3
+            },
+            {
+                "time": 4000,
+                "string": 0
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Acoustic 2",
+        "notes": [
+            {
+                "time": 0,
+                "string": 6
+            },
+            {
+                "time": 0,
+                "string": 1
+            },
+            {
+                "time": 250,
+                "string": 2
+            },
+            {
+                "time": 500,
+                "string": 5
+            },
+            {
+                "time": 750,
+                "string": 1
+            },
+            {
+                "time": 1000,
+                "string": 6
+            },
+            {
+                "time": 1250,
+                "string": 2
+            },
+            {
+                "time": 1500,
+                "string": 5
+            },
+            {
+                "time": 1750,
+                "string": 3
+            },
+            {
+                "time": 2000,
+                "string": 0
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Acoustic 3",
+        "notes": [
+            {
+                "time": 0,
+                "string": 6
+            },
+            {
+                "time": 10,
+                "string": 5
+            },
+            {
+                "time": 20,
+                "string": 4
+            },
+            {
+                "time": 30,
+                "string": 3
+            },
+            {
+                "time": 40,
+                "string": 2
+            },
+            {
+                "time": 50,
+                "string": 1
+            },
+            {
+                "time": 500,
+                "string": 6
+            },
+            {
+                "time": 510,
+                "string": 5
+            },
+            {
+                "time": 520,
+                "string": 4
+            },
+            {
+                "time": 530,
+                "string": 3
+            },
+            {
+                "time": 540,
+                "string": 2
+            },
+            {
+                "time": 550,
+                "string": 1
+            },
+            {
+                "time": 750,
+                "string": 1
+            },
+            {
+                "time": 760,
+                "string": 2
+            },
+            {
+                "time": 770,
+                "string": 3
+            },
+            {
+                "time": 780,
+                "string": 4
+            },
+            {
+                "time": 790,
+                "string": 5
+            },
+            {
+                "time": 800,
+                "string": 6
+            },
+            {
+                "time": 1000,
+                "string": 6
+            },
+            {
+                "time": 1010,
+                "string": 5
+            },
+            {
+                "time": 1020,
+                "string": 4
+            },
+            {
+                "time": 1030,
+                "string": 3
+            },
+            {
+                "time": 1040,
+                "string": 2
+            },
+            {
+                "time": 1050,
+                "string": 1
+            },
+            {
+                "time": 1500,
+                "string": 6
+            },
+            {
+                "time": 1510,
+                "string": 5
+            },
+            {
+                "time": 1520,
+                "string": 4
+            },
+            {
+                "time": 1530,
+                "string": 3
+            },
+            {
+                "time": 1540,
+                "string": 2
+            },
+            {
+                "time": 1550,
+                "string": 1
+            },
+            {
+                "time": 2000,
+                "string": 0
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Acoustic 4",
+        "notes": [
+            {
+                "time": 0,
+                "string": 6
+            },
+            {
+                "time": 500,
+                "string": 3
+            },
+            {
+                "time": 510,
+                "string": 2
+            },
+            {
+                "time": 520,
+                "string": 1
+            },
+            {
+                "time": 1000,
+                "string": 5
+            },
+            {
+                "time": 1500,
+                "string": 3
+            },
+            {
+                "time": 1510,
+                "string": 2
+            },
+            {
+                "time": 1520,
+                "string": 1
+            },
+            {
+                "time": 2000,
+                "string": 0
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Metal 1",
+        "notes": [
+            {
+                "string": 6,
+                "time": 0
+            },
+            {
+                "string": 5,
+                "time": 0
+            },
+            {
+                "string": 99,
+                "time": 229
+            },
+            {
+                "string": 6,
+                "time": 249
+            },
+            {
+                "string": 5,
+                "time": 249
+            },
+            {
+                "string": 99,
+                "time": 479
+            },
+            {
+                "string": 6,
+                "time": 499
+            },
+            {
+                "string": 5,
+                "time": 499
+            },
+            {
+                "string": 99,
+                "time": 729
+            },
+            {
+                "string": 6,
+                "time": 749
+            },
+            {
+                "string": 5,
+                "time": 749
+            },
+            {
+                "string": 99,
+                "time": 979
+            },
+            {
+                "string": 6,
+                "time": 999
+            },
+            {
+                "string": 5,
+                "time": 999
+            },
+            {
+                "string": 99,
+                "time": 1229
+            },
+            {
+                "string": 6,
+                "time": 1249
+            },
+            {
+                "string": 5,
+                "time": 1249
+            },
+            {
+                "string": 99,
+                "time": 1479
+            },
+            {
+                "string": 6,
+                "time": 1499
+            },
+            {
+                "string": 5,
+                "time": 1499
+            },
+            {
+                "string": 99,
+                "time": 1729
+            },
+            {
+                "string": 6,
+                "time": 1749
+            },
+            {
+                "string": 5,
+                "time": 1749
+            },
+            {
+                "string": 99,
+                "time": 1979
+            },
+            {
+                "string": 0,
+                "time": 1999
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "name": "Metal 2",
+        "notes": [
+            {
+                "string": 6,
+                "time": 0
+            },
+            {
+                "string": 5,
+                "time": 0
+            },
+            {
+                "string": 99,
+                "time": 229
+            },
+            {
+                "string": 6,
+                "time": 249
+            },
+            {
+                "string": 99,
+                "time": 479
+            },
+            {
+                "string": 6,
+                "time": 499
+            },
+            {
+                "string": 99,
+                "time": 729
+            },
+            {
+                "string": 6,
+                "time": 749
+            },
+            {
+                "string": 5,
+                "time": 749
+            },
+            {
+                "string": 99,
+                "time": 979
+            },
+            {
+                "string": 6,
+                "time": 999
+            },
+            {
+                "string": 99,
+                "time": 1229
+            },
+            {
+                "string": 6,
+                "time": 1249
+            },
+            {
+                "string": 99,
+                "time": 1479
+            },
+            {
+                "string": 6,
+                "time": 1499
+            },
+            {
+                "string": 5,
+                "time": 1499
+            },
+            {
+                "string": 99,
+                "time": 1729
+            },
+            {
+                "string": 6,
+                "time": 1749
+            },
+            {
+                "string": 99,
+                "time": 1979
+            },
+            {
+                "string": 0,
+                "time": 1999
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Metal 3",
+        "notes": [
+            {
+                "string": 6,
+                "time": 0
+            },
+            {
+                "string": 5,
+                "time": 0
+            },
+            {
+                "string": 99,
+                "time": 114
+            },
+            {
+                "string": 6,
+                "time": 124
+            },
+            {
+                "string": 6,
+                "time": 249
+            },
+            {
+                "string": 6,
+                "time": 375
+            },
+            {
+                "string": 6,
+                "time": 500
+            },
+            {
+                "string": 6,
+                "time": 625
+            },
+            {
+                "string": 6,
+                "time": 750
+            },
+            {
+                "string": 5,
+                "time": 750
+            },
+            {
+                "string": 99,
+                "time": 864
+            },
+            {
+                "string": 6,
+                "time": 875
+            },
+            {
+                "string": 6,
+                "time": 1000
+            },
+            {
+                "string": 6,
+                "time": 1125
+            },
+            {
+                "string": 6,
+                "time": 1250
+            },
+            {
+                "string": 6,
+                "time": 1374
+            },
+            {
+                "string": 6,
+                "time": 1499
+            },
+            {
+                "string": 5,
+                "time": 1499
+            },
+            {
+                "string": 99,
+                "time": 1614
+            },
+            {
+                "string": 6,
+                "time": 1624
+            },
+            {
+                "string": 6,
+                "time": 1749
+            },
+            {
+                "string": 6,
+                "time": 1874
+            },
+            {
+                "string": 0,
+                "time": 1999
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Metal 4",
+        "notes": [
+            {
+                "string": 6,
+                "time": 0
+            },
+            {
+                "string": 5,
+                "time": 0
+            },
+            {
+                "string": 99,
+                "time": 1479
+            },
+            {
+                "string": 6,
+                "time": 1500
+            },
+            {
+                "string": 5,
+                "time": 1500
+            },
+            {
+                "string": 99,
+                "time": 1979
+            },
+            {
+                "string": 0,
+                "time": 2000
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "name": "Pop 1",
+        "notes": [
+            {
+                "string": 6,
+                "time": 0
+            },
+            {
+                "string": 4,
+                "time": 250
+            },
+            {
+                "string": 3,
+                "time": 500
+            },
+            {
+                "string": 2,
+                "time": 500
+            },
+            {
+                "string": 1,
+                "time": 500
+            },
+            {
+                "string": 6,
+                "time": 750
+            },
+            {
+                "string": 4,
+                "time": 1250
+            },
+            {
+                "string": 3,
+                "time": 1500
+            },
+            {
+                "string": 2,
+                "time": 1500
+            },
+            {
+                "string": 1,
+                "time": 1500
+            },
+            {
+                "string": 0,
+                "time": 2000
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "name": "Pop 2",
+        "notes": [
+            {
+                "string": 6,
+                "time": 0
+            },
+            {
+                "string": 4,
+                "time": 250
+            },
+            {
+                "string": 3,
+                "time": 500
+            },
+            {
+                "string": 2,
+                "time": 500
+            },
+            {
+                "string": 1,
+                "time": 500
+            },
+            {
+                "string": 6,
+                "time": 750
+            },
+            {
+                "string": 3,
+                "time": 875
+            },
+            {
+                "string": 2,
+                "time": 875
+            },
+            {
+                "string": 1,
+                "time": 875
+            },
+            {
+                "string": 6,
+                "time": 1000
+            },
+            {
+                "string": 4,
+                "time": 1250
+            },
+            {
+                "string": 3,
+                "time": 1500
+            },
+            {
+                "string": 2,
+                "time": 1500
+            },
+            {
+                "string": 1,
+                "time": 1500
+            },
+            {
+                "string": 6,
+                "time": 1750
+            },
+            {
+                "string": 3,
+                "time": 1875
+            },
+            {
+                "string": 2,
+                "time": 1875
+            },
+            {
+                "string": 1,
+                "time": 1875
+            },
+            {
+                "string": 0,
+                "time": 2000
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "name": "Pop 3",
+        "notes": [
+            {
+                "string": 6,
+                "time": 0
+            },
+            {
+                "string": 3,
+                "time": 0
+            },
+            {
+                "string": 2,
+                "time": 0
+            },
+            {
+                "string": 1,
+                "time": 0
+            },
+            {
+                "string": 3,
+                "time": 500
+            },
+            {
+                "string": 2,
+                "time": 500
+            },
+            {
+                "string": 1,
+                "time": 500
+            },
+            {
+                "string": 6,
+                "time": 750
+            },
+            {
+                "string": 3,
+                "time": 750
+            },
+            {
+                "string": 2,
+                "time": 750
+            },
+            {
+                "string": 1,
+                "time": 750
+            },
+            {
+                "string": 6,
+                "time": 1250
+            },
+            {
+                "string": 3,
+                "time": 1250
+            },
+            {
+                "string": 2,
+                "time": 1250
+            },
+            {
+                "string": 1,
+                "time": 1250
+            },
+            {
+                "string": 3,
+                "time": 1500
+            },
+            {
+                "string": 2,
+                "time": 1500
+            },
+            {
+                "string": 1,
+                "time": 1500
+            },
+            {
+                "string": 3,
+                "time": 1750
+            },
+            {
+                "string": 2,
+                "time": 1750
+            },
+            {
+                "string": 1,
+                "time": 1750
+            },
+            {
+                "string": 0,
+                "time": 2000
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Pop 4",
+        "notes": [
+            {
+                "string": 6,
+                "time": 0
+            },
+            {
+                "string": 3,
+                "time": 500
+            },
+            {
+                "string": 2,
+                "time": 500
+            },
+            {
+                "string": 1,
+                "time": 500
+            },
+            {
+                "string": 3,
+                "time": 1250
+            },
+            {
+                "string": 2,
+                "time": 1250
+            },
+            {
+                "string": 1,
+                "time": 1250
+            },
+            {
+                "string": 6,
+                "time": 1500
+            },
+            {
+                "string": 3,
+                "time": 1500
+            },
+            {
+                "string": 2,
+                "time": 1500
+            },
+            {
+                "string": 1,
+                "time": 1500
+            },
+            {
+                "string": 3,
+                "time": 1750
+            },
+            {
+                "string": 2,
+                "time": 1750
+            },
+            {
+                "string": 1,
+                "time": 1750
+            },
+            {
+                "string": 0,
+                "time": 2000
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "name": "Reggae 1",
+        "notes": [
+            {
+                "string": 6,
+                "time": 0
+            },
+            {
+                "string": 3,
+                "time": 500
+            },
+            {
+                "string": 2,
+                "time": 500
+            },
+            {
+                "string": 1,
+                "time": 500
+            },
+            {
+                "string": 99,
+                "time": 562
+            },
+            {
+                "string": 3,
+                "time": 750
+            },
+            {
+                "string": 2,
+                "time": 750
+            },
+            {
+                "string": 1,
+                "time": 750
+            },
+            {
+                "string": 99,
+                "time": 812
+            },
+            {
+                "string": 6,
+                "time": 1250
+            },
+            {
+                "string": 3,
+                "time": 1500
+            },
+            {
+                "string": 2,
+                "time": 1500
+            },
+            {
+                "string": 1,
+                "time": 1500
+            },
+            {
+                "string": 99,
+                "time": 1562
+            },
+            {
+                "string": 5,
+                "time": 1750
+            },
+            {
+                "string": 0,
+                "time": 2000
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "name": "Reggae 2",
+        "notes": [
+            {
+                "string": 6,
+                "time": 0
+            },
+            {
+                "string": 3,
+                "time": 500
+            },
+            {
+                "string": 2,
+                "time": 500
+            },
+            {
+                "string": 1,
+                "time": 500
+            },
+            {
+                "string": 99,
+                "time": 625
+            },
+            {
+                "string": 3,
+                "time": 1500
+            },
+            {
+                "string": 2,
+                "time": 1500
+            },
+            {
+                "string": 1,
+                "time": 1500
+            },
+            {
+                "string": 99,
+                "time": 1625
+            },
+            {
+                "string": 0,
+                "time": 2000
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "name": "Reggae 3",
+        "notes": [
+            {
+                "string": 6,
+                "time": 0
+            },
+            {
+                "string": 3,
+                "time": 500
+            },
+            {
+                "string": 2,
+                "time": 500
+            },
+            {
+                "string": 1,
+                "time": 500
+            },
+            {
+                "string": 99,
+                "time": 562
+            },
+            {
+                "string": 3,
+                "time": 750
+            },
+            {
+                "string": 2,
+                "time": 750
+            },
+            {
+                "string": 1,
+                "time": 750
+            },
+            {
+                "string": 99,
+                "time": 812
+            },
+            {
+                "string": 3,
+                "time": 1500
+            },
+            {
+                "string": 2,
+                "time": 1500
+            },
+            {
+                "string": 1,
+                "time": 1500
+            },
+            {
+                "string": 99,
+                "time": 1562
+            },
+            {
+                "string": 0,
+                "time": 2000
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "name": "Reggae 4",
+        "notes": [
+            {
+                "string": 3,
+                "time": 500
+            },
+            {
+                "string": 2,
+                "time": 500
+            },
+            {
+                "string": 1,
+                "time": 500
+            },
+            {
+                "string": 99,
+                "time": 562
+            },
+            {
+                "string": 3,
+                "time": 750
+            },
+            {
+                "string": 2,
+                "time": 750
+            },
+            {
+                "string": 1,
+                "time": 750
+            },
+            {
+                "string": 99,
+                "time": 812
+            },
+            {
+                "string": 3,
+                "time": 1500
+            },
+            {
+                "string": 2,
+                "time": 1500
+            },
+            {
+                "string": 1,
+                "time": 1500
+            },
+            {
+                "string": 99,
+                "time": 1562
+            },
+            {
+                "string": 0,
+                "time": 2000
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "name": "Jazz 1",
+        "notes": [
+            {
+                "string": 6,
+                "time": 0
+            },
+            {
+                "string": 4,
+                "time": 0
+            },
+            {
+                "string": 3,
+                "time": 0
+            },
+            {
+                "string": 2,
+                "time": 0
+            },
+            {
+                "string": 6,
+                "time": 500
+            },
+            {
+                "string": 6,
+                "time": 1000
+            },
+            {
+                "string": 6,
+                "time": 1500
+            },
+            {
+                "string": 99,
+                "time": 1979
+            },
+            {
+                "string": 0,
+                "time": 2000
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "name": "Jazz 2",
+        "notes": [
+            {
+                "string": 6,
+                "time": 0
+            },
+            {
+                "string": 4,
+                "time": 0
+            },
+            {
+                "string": 3,
+                "time": 0
+            },
+            {
+                "string": 2,
+                "time": 0
+            },
+            {
+                "string": 99,
+                "time": 479
+            },
+            {
+                "string": 6,
+                "time": 499
+            },
+            {
+                "string": 6,
+                "time": 999
+            },
+            {
+                "string": 6,
+                "time": 1500
+            },
+            {
+                "string": 4,
+                "time": 1500
+            },
+            {
+                "string": 3,
+                "time": 1500
+            },
+            {
+                "string": 2,
+                "time": 1500
+            },
+            {
+                "string": 99,
+                "time": 1979
+            },
+            {
+                "string": 0,
+                "time": 2000
+            }
+        ]
+    },
+    {
+        "id": 19,
+        "name": "Jazz 3",
+        "notes": [
+            {
+                "string": 6,
+                "time": 0
+            },
+            {
+                "string": 4,
+                "time": 354
+            },
+            {
+                "string": 3,
+                "time": 354
+            },
+            {
+                "string": 2,
+                "time": 354
+            },
+            {
+                "string": 99,
+                "time": 479
+            },
+            {
+                "string": 6,
+                "time": 499
+            },
+            {
+                "string": 6,
+                "time": 999
+            },
+            {
+                "string": 6,
+                "time": 1500
+            },
+            {
+                "string": 0,
+                "time": 2000
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "name": "Jazz 4",
+        "notes": [
+            {
+                "string": 6,
+                "time": 0
+            },
+            {
+                "string": 4,
+                "time": 354
+            },
+            {
+                "string": 3,
+                "time": 354
+            },
+            {
+                "string": 2,
+                "time": 354
+            },
+            {
+                "string": 99,
+                "time": 479
+            },
+            {
+                "string": 6,
+                "time": 499
+            },
+            {
+                "string": 6,
+                "time": 999
+            },
+            {
+                "string": 4,
+                "time": 999
+            },
+            {
+                "string": 3,
+                "time": 999
+            },
+            {
+                "string": 2,
+                "time": 999
+            },
+            {
+                "string": 99,
+                "time": 1479
+            },
+            {
+                "string": 6,
+                "time": 1499
+            },
+            {
+                "string": 4,
+                "time": 1499
+            },
+            {
+                "string": 3,
+                "time": 1499
+            },
+            {
+                "string": 2,
+                "time": 1499
+            },
+            {
+                "string": 99,
+                "time": 1979
+            },
+            {
+                "string": 0,
+                "time": 1999
+            }
+        ]
+    }
+]

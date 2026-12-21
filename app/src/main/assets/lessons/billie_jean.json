@@ -1,0 +1,184 @@
+{
+    "app": "real_guitar",
+    "id": 81,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#pop_edm#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 4,
+    "bpm": 116,
+    "name": "Billie Jean",
+    "notes": [
+        {
+            "time": 0,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 258,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 516,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 774,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 1032,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 1290,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 1548,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 1806,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2064,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 2322,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2580,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 2838,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 3096,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 3354,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 3612,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 3870,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4128,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 4386,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4644,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 4902,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 5160,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 5418,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 5676,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 5934,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 6192,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 6450,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 6708,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 6966,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 7224,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 7482,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 7740,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 7998,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 8256,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=yn0BBib26vI",
+    "url_thumbnail": "lesson_michaeljackson.png"
+}

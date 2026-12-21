@@ -1,0 +1,164 @@
+{
+    "app": "real_guitar",
+    "id": 52,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 1,
+    "bpm": 82,
+    "name": "Otherside",
+    "notes": [
+        {
+            "time": 0,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 729,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 1458,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 1944,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 2673,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 3159,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 3402,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 3645,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 3888,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 5832,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 6561,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 7290,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 7776,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 8505,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 9234,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 9720,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 10449,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 10935,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 11178,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 11421,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 11664,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 12393,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 12879,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 13122,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 13608,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 14337,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 15066,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 15552,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 16000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=JfWbO0cgDhU",
+    "url_thumbnail": "lesson_redhot.png"
+}

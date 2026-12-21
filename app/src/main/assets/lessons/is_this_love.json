@@ -1,0 +1,214 @@
+{
+    "app": "real_guitar",
+    "id": 43,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#world#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 0,
+    "bpm": 102,
+    "name": "Is This Love",
+    "notes": [
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 209,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 587,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 1091,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 1875,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 2253,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 2471,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 2841,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 4398,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4633,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 5002,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 5565,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 6339,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 6659,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 6861,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 7223,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 7433,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 7786,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 8047,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 8904,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 9131,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 9492,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 10047,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 10828,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 11147,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 11358,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 11736,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 13387,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 13605,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 13975,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 14495,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 15261,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 15613,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 15807,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 16144,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 16363,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 16666,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 16910,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 19020,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=1KvLlQ6fR20",
+    "url_thumbnail": "lesson_isthislove.png"
+}

@@ -1,0 +1,134 @@
+{
+    "app": "real_guitar",
+    "id": 9,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 4,
+    "bpm": 111,
+    "name": "Another One Bite The Dust",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 135,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 270,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 810,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 1350,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2295,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2430,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2700,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2970,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 3240,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 3375,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 4320,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 4455,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 4590,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 5130,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 5670,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 6615,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 6750,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7020,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7290,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 7560,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7695,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 8910,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=mW8a-zN-USM",
+    "url_thumbnail": "lesson_queen.png"
+}

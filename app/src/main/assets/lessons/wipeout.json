@@ -1,0 +1,519 @@
+{
+    "app": "real_guitar",
+    "id": 91,
+    "date": "2024-01-01-00-00",
+    "difficulty": 5,
+    "genre": "#world#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 1,
+    "bpm": 97,
+    "name": "Wipeout",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 206,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 412,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 618,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 824,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 1030,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 1236,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 1442,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 1648,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 1854,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 2060,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 2266,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 2472,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 2678,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 2884,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 3090,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 3296,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 3502,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 3708,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 3914,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 4120,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 4326,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 4532,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 4738,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 4944,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 5150,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 5356,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 5562,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 5768,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 5974,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 6180,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 6386,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 6592,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 6798,
+            "note": 4,
+            "fret": 1
+        },
+        {
+            "time": 7004,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 7210,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 7416,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 7622,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 7828,
+            "note": 4,
+            "fret": 1
+        },
+        {
+            "time": 8034,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 8240,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 8446,
+            "note": 4,
+            "fret": 1
+        },
+        {
+            "time": 8652,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 8858,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 9064,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 9270,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 9476,
+            "note": 4,
+            "fret": 1
+        },
+        {
+            "time": 9682,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 9888,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 10094,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 10300,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 10506,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 10712,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 10918,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 11124,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 11330,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 11536,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 11742,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 11948,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 12154,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 12360,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 12566,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 12772,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 12978,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 13184,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 13390,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 13596,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 13802,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 14008,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 14214,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 14420,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 14626,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 14832,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 15038,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 15244,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 15450,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 15656,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 15862,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 16068,
+            "note": 4,
+            "fret": 1
+        },
+        {
+            "time": 16274,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 16480,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 16686,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 16892,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 17098,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 17304,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 17510,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 17716,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 17922,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 18128,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 18334,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 18540,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 18746,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 18952,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 19158,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 19364,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 19570,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 19776,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 19982,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 20188,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 20394,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=Pv9pXzlh-HA",
+    "url_thumbnail": "lesson_surf.png"
+}

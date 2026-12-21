@@ -1,0 +1,269 @@
+{
+    "app": "real_guitar",
+    "id": 56,
+    "date": "2024-01-01-00-00",
+    "difficulty": 4,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 1,
+    "bpm": 124,
+    "name": "Enter Sandman",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 482,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 723,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 964,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 1205,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 1687,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 1928,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2410,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 2651,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 2892,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 3133,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 3615,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 3856,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4338,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 4579,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 4820,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 5061,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 5543,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 5784,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 6266,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 6507,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 6748,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 6989,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 7471,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 7712,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 8194,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 8435,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 8676,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 8917,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 9399,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 9640,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 10122,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 10363,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 10604,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 10845,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 11327,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 11568,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 12050,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 12291,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 12532,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 12773,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 13255,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 13496,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 13978,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 14219,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 14460,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 14701,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 15183,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 15424,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 16000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=E5ExQroEsHs",
+    "url_thumbnail": "lesson_metalica.png"
+}

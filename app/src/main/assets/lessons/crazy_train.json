@@ -1,0 +1,144 @@
+{
+    "app": "real_guitar",
+    "id": 96,
+    "date": "2024-01-01-00-00",
+    "difficulty": 1,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 70,
+    "name": "Crazy Train",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 215,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 1720,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 1935,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 2580,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2795,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 3440,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 3655,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 5160,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 5375,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 6020,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 6235,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 6880,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 7095,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 8600,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 8815,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 9460,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 9675,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 10320,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 10535,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 12040,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 12255,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 12900,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 13115,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 15615,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=Q_8_7i8YRZQ",
+    "url_thumbnail": "lesson_ozzy.png"
+}

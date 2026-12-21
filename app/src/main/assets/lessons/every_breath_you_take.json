@@ -1,0 +1,309 @@
+{
+    "app": "real_guitar",
+    "id": 3,
+    "date": "2024-01-01-00-00",
+    "difficulty": 5,
+    "genre": "#pop_edm#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 1,
+    "bpm": 117,
+    "name": "Every Breath You Take",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 256,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 512,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 768,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 1024,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 1280,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 1536,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 1792,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 2048,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 2304,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 2560,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 2816,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 3072,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 3328,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 3584,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 3840,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 4096,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 4352,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 4608,
+            "note": 3,
+            "fret": 1
+        },
+        {
+            "time": 4864,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 5120,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 5376,
+            "note": 3,
+            "fret": 1
+        },
+        {
+            "time": 5632,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 5888,
+            "note": 3,
+            "fret": 1
+        },
+        {
+            "time": 6144,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 6400,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 6656,
+            "note": 3,
+            "fret": 1
+        },
+        {
+            "time": 6912,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 7168,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 7424,
+            "note": 3,
+            "fret": 1
+        },
+        {
+            "time": 7680,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 7936,
+            "note": 3,
+            "fret": 1
+        },
+        {
+            "time": 8192,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 8448,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 8704,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 8960,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 9216,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 9472,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 9728,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 9984,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 10240,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 10496,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 10752,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 11008,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 11264,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 11520,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 11776,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 12032,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 12288,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 12544,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 12800,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 13056,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 13312,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 13568,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 13824,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 14080,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 14336,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 15328,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=it0GhppHwIU",
+    "url_thumbnail": "lesson_thepolice.png"
+}
