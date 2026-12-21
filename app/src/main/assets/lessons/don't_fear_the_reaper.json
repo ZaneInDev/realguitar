@@ -1,0 +1,349 @@
+{
+    "app": "real_guitar",
+    "id": 35,
+    "date": "2024-01-01-00-00",
+    "difficulty": 4,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 1,
+    "bpm": 142,
+    "name": "Don't Fear The Reaper",
+    "notes": [
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 211,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 422,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 633,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 844,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 1055,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 1266,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 1477,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 1688,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 1899,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 2110,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 2321,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 2532,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 2743,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 2954,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 3165,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 3376,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 3587,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 3798,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 4009,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 4220,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 4431,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 4642,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 4853,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 5064,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 5275,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 5486,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 5697,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 5908,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 6119,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 6330,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 6541,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 6752,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 6963,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 7174,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 7385,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 7596,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 7807,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 8018,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 8229,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 8440,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 8651,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 8862,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 9073,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 9284,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 9495,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 9706,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 9917,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 10128,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 10339,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 10550,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 10761,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 10972,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 11183,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 11394,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 11605,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 11816,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 12027,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 12238,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 12449,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 12660,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 12871,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 13082,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 13293,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 13504,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 13700,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=5fUJ7QDgwZU",
+    "url_thumbnail": "lesson_blueoyster.png"
+}

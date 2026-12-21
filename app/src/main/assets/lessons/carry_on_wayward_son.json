@@ -1,0 +1,194 @@
+{
+    "app": "real_guitar",
+    "id": 46,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 126,
+    "name": "Carry On Wayward Son",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 238,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 476,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 714,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 1428,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 1666,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 1904,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 2142,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2856,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 3094,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 3332,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 3451,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 3570,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 3808,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4046,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 4760,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4998,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 5712,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 5950,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 6188,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 6426,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 7140,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 7378,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 7616,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 7854,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 8568,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 8806,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 9044,
+            "note": 5,
+            "fret": 7
+        },
+        {
+            "time": 9163,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 9282,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 9520,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 9758,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 10472,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 10710,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 10800,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=XnD5EjrrPkc",
+    "url_thumbnail": "lesson_carryonwaywardson.png"
+}

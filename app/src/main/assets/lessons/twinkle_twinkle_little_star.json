@@ -1,0 +1,164 @@
+{
+    "app": "real_guitar",
+    "id": 30,
+    "date": "2024-01-01-00-00",
+    "difficulty": 1,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 0,
+    "bpm": 105,
+    "name": "Twinkle Twinkle Little Star",
+    "notes": [
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 571,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 1142,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 1713,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 2284,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 2855,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 3426,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 4568,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 5139,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 5710,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 6281,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 6852,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 7423,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 7994,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 9136,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 9707,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 10278,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 10849,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 11420,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 11991,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 12562,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 13704,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 14275,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 14846,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 15417,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 15988,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 16559,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 17130,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 18843,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=gU_pgclWbOA",
+    "url_thumbnail": "lesson_classic.png"
+}

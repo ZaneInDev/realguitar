@@ -1,0 +1,264 @@
+{
+    "app": "real_guitar",
+    "id": 100,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 113,
+    "name": "Immigrant Song",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 266,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 399,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 532,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 665,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 931,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 1064,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 1330,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 1463,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 1596,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 1729,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 1995,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 2128,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 2394,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 2527,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 2660,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 2793,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 3059,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 3192,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 3458,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 3591,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 3724,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 3857,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 4123,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 4256,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 4522,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 4655,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 4788,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 4921,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 5187,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 5320,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 5586,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 5719,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 5852,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 5985,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 6251,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 6384,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 6650,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 6783,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 6916,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 7049,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 7315,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 7448,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 7714,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 7847,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 7980,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 8113,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 8379,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 8512,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=05rypkeBWrg",
+    "url_thumbnail": "lesson_ledzepplin.png"
+}

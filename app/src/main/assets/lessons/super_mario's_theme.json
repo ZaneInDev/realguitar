@@ -1,0 +1,394 @@
+{
+    "app": "real_guitar",
+    "id": 61,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 0,
+    "bpm": 95,
+    "name": "Super Mario's Theme",
+    "notes": [
+        {
+            "time": 0,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 185,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 470,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 798,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 949,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 1260,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 1857,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 2454,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 2916,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 3336,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 3807,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 4108,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 4410,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 4545,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 4839,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 4975,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 5268,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 5419,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 5696,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 5872,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 6184,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 6478,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 6629,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 6755,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 7217,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 7663,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 8093,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 8537,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 8814,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 9125,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 9259,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 9579,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 9722,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 10041,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 10201,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 10495,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 10663,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 10965,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 11243,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 11385,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 11537,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 12318,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 12477,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 12646,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 12806,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 13074,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 13376,
+            "note": 3,
+            "fret": 1
+        },
+        {
+            "time": 13528,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 13679,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 13990,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 14134,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 14276,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 14739,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 14889,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 15051,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 15201,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 15487,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 15799,
+            "note": 1,
+            "fret": 8
+        },
+        {
+            "time": 16068,
+            "note": 1,
+            "fret": 8
+        },
+        {
+            "time": 16211,
+            "note": 1,
+            "fret": 8
+        },
+        {
+            "time": 17161,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 17320,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 17471,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 17639,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 17900,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 18185,
+            "note": 3,
+            "fret": 1
+        },
+        {
+            "time": 18337,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 18472,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 18791,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 18925,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 19069,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 19539,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 20002,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 20439,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 21304,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=NEbdPMuQ8D0",
+    "url_thumbnail": "lesson_mariobros.png"
+}

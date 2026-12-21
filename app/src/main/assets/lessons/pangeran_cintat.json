@@ -1,0 +1,269 @@
+{
+    "app": "real_guitar",
+    "id": 95,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 112,
+    "name": "Pangeran Cintat",
+    "notes": [
+        {
+            "time": 0,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 268,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 402,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 536,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 670,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 938,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 1066,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 1334,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 1468,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 1602,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 1736,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 2004,
+            "note": 3,
+            "fret": 6
+        },
+        {
+            "time": 2138,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 2406,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 2540,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 2674,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 2808,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 3076,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 3210,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 3478,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 3612,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 3746,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 3880,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 4148,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 4282,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 4550,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 4684,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 4818,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 4952,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 5220,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 5354,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 5622,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 5756,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 5890,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 6024,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 6292,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 6426,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 6694,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 6828,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 6962,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 7096,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 7364,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 7498,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 7766,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 7900,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 8034,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 8168,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 8436,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 8570,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 8999,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=GooKdh--vHg",
+    "url_thumbnail": "lesson_dewa19.png"
+}

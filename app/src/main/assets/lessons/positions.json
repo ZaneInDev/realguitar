@@ -1,0 +1,224 @@
+{
+    "app": "real_guitar",
+    "id": 21,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#pop_edm#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 4,
+    "bpm": 144,
+    "name": "Positions",
+    "notes": [
+        {
+            "time": 0,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 208,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 416,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 624,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 1040,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 1040,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 1456,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 1872,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 2080,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 2288,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 3329,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 3537,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 3745,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 3953,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 4369,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 4369,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 4785,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 5201,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 5409,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 5617,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 6658,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 6866,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 7074,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 7282,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 7698,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 7698,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 8114,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 8530,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 8738,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 8946,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 9987,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 10195,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 10403,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 10611,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 11027,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 11027,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 11443,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 11859,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 12067,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 12275,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 13316,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=JTkHY3aaFNQ",
+    "url_thumbnail": "lesson_arianagrande.png"
+}

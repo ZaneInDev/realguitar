@@ -1,0 +1,474 @@
+{
+    "app": "real_guitar",
+    "id": 72,
+    "date": "2024-01-01-00-00",
+    "difficulty": 5,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 190,
+    "name": "Power Rangers Theme",
+    "notes": [
+        {
+            "time": 0,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 105,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 210,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 315,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 420,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 525,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 630,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 735,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 840,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 945,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 1050,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 1155,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 1260,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 1365,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 1470,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 1575,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 1680,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 1785,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 1890,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 1995,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 2100,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 2205,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 2310,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 2415,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 2520,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 2625,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 2730,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 2835,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 2940,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 3045,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 3150,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 3255,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 3360,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 3465,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 3570,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 3675,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 3780,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 3885,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 3990,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 4095,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 4200,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 4305,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 4410,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 4515,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 4620,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 4725,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 4830,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 4935,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 5040,
+            "note": 1,
+            "fret": 7
+        },
+        {
+            "time": 5145,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 5250,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 5355,
+            "note": 1,
+            "fret": 7
+        },
+        {
+            "time": 5460,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 5565,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 5670,
+            "note": 1,
+            "fret": 7
+        },
+        {
+            "time": 5775,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 5880,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 5985,
+            "note": 1,
+            "fret": 7
+        },
+        {
+            "time": 6090,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 6195,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 6300,
+            "note": 1,
+            "fret": 7
+        },
+        {
+            "time": 6405,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 6510,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 6615,
+            "note": 1,
+            "fret": 7
+        },
+        {
+            "time": 6720,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 6825,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 6930,
+            "note": 1,
+            "fret": 7
+        },
+        {
+            "time": 7035,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 7140,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 7245,
+            "note": 1,
+            "fret": 7
+        },
+        {
+            "time": 7350,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 7455,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 7560,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 7560,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 8190,
+            "note": 1,
+            "fret": 7
+        },
+        {
+            "time": 8190,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 8820,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 8820,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 9450,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 9450,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 9660,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 9660,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 9870,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 9870,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 10080,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 10080,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 10290,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 10290,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 10500,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 10500,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 11000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=2dLArrApm0c",
+    "url_thumbnail": "lesson_powerrangers.png"
+}

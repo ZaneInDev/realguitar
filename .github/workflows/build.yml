@@ -1,0 +1,102 @@
+name: Build
+
+on:
+    push:
+        branches: [ main, master ]
+    pull_request:
+        branches: [ main, master ]
+    workflow_dispatch:
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        permissions:
+            contents: write
+        steps:
+            - uses: actions/checkout@v6
+
+            - name: Set up JDK 17
+              id: setup_java_primary
+              uses: actions/setup-java@v4.9.1
+              with:
+                java-version: '17'
+                distribution: 'temurin'
+                cache: gradle
+            - name: Ensure Android SDK licenses and CMake/NDK for C++
+              run: |
+                SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+                SDKMANAGER=$(command -v sdkmanager || find "$SDK_ROOT" -name "sdkmanager" 2>/dev/null | head -n1)
+                yes | "$SDKMANAGER" --licenses >/dev/null || true
+                if [ -n "3.22.1" ]; then
+                  yes | "$SDKMANAGER" --install "cmake;3.22.1" || true
+                fi
+                NDK_DIR=$(ls -d "$SDK_ROOT/ndk/"* 2>/dev/null | sort -V | tail -n1 || true)
+                if [ -n "$NDK_DIR" ]; then
+                  echo "ANDROID_NDK_HOME=$NDK_DIR" >> "$GITHUB_ENV"
+                  echo "NDK_HOME=$NDK_DIR" >> "$GITHUB_ENV"
+                fi
+            - name: Build with Gradle (JDK 17)
+              id: build_primary
+              continue-on-error: true
+              run: |
+                chmod +x gradlew
+                ./gradlew assembleDebug 2>&1 | tee build.log
+                exit "${PIPESTATUS[0]}"
+              shell: bash
+
+            - name: Check for JDK version-mismatch failure
+              id: check_mismatch
+              if: steps.build_primary.outcome == 'failure'
+              run: |
+                if grep -qE 'Unsupported class file major version|invalid source release|invalid target release|Dependency .* requires at least JVM runtime version|FAILURE: Build failed.*(class file version|bytecode version)' build.log; then
+                  echo "mismatch=true" >> "$GITHUB_OUTPUT"
+                else
+                  echo "mismatch=false" >> "$GITHUB_OUTPUT"
+                fi
+
+            - name: Set up JDK 21 (retry)
+              id: setup_java_retry
+              if: steps.build_primary.outcome == 'failure' && steps.check_mismatch.outputs.mismatch == 'true'
+              uses: actions/setup-java@v4.9.1
+              with:
+                java-version: '21'
+                distribution: 'temurin'
+                cache: gradle
+
+            - name: Build with Gradle (retry on JDK 21)
+              id: build_retry
+              if: steps.build_primary.outcome == 'failure' && steps.check_mismatch.outputs.mismatch == 'true'
+              run: |
+                ./gradlew assembleDebug
+              shell: bash
+
+            - name: Fail if build did not succeed
+              if: steps.build_primary.outcome == 'failure' && steps.check_mismatch.outputs.mismatch != 'true'
+              run: |
+                echo "Build failed and the failure does not look like a JDK version mismatch; see the 'Build with Gradle' step log above."
+                exit 1
+
+            - name: Upload build output
+              uses: actions/upload-artifact@v6
+              with:
+                name: build-output
+                path: |
+                    **/build/outputs/apk/**/*.apk
+                    **/build/libs/*.jar
+                if-no-files-found: warn
+
+            - name: Publish direct APK download (release asset)
+              env:
+                GH_TOKEN: ${{ github.token }}
+              run: |
+                shopt -s globstar nullglob
+                apks=(**/build/outputs/apk/**/*.apk)
+                if [ "${#apks[@]}" -eq 0 ]; then
+                  echo "No .apk files found under build/outputs/apk to publish directly."
+                  exit 0
+                fi
+                tag="build-${GITHUB_RUN_NUMBER:-${GITHUB_RUN_ID}}"
+                if ! gh release view "$tag" >/dev/null 2>&1; then
+                  gh release create "$tag" --title "Build ${GITHUB_RUN_NUMBER:-latest} (${GITHUB_SHA::7})" --notes "Automated APK build output."
+                fi
+                gh release upload "$tag" ${apks[@]+"${apks[@]}"} --clobber

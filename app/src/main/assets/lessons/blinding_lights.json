@@ -1,0 +1,139 @@
+{
+    "app": "real_guitar",
+    "id": 15,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#pop_edm#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 4,
+    "bpm": 85,
+    "name": "Blinding Lights",
+    "notes": [
+        {
+            "time": 0,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 704,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 1232,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 1408,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 1584,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 1936,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 2288,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 2816,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 3520,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 4048,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 4224,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 4400,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 4752,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 5104,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 5632,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 5808,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 6160,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 6512,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 7040,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 7216,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 7568,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 7920,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 8448,
+            "note": 2,
+            "fret": 6
+        },
+        {
+            "time": 11088,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=5uxqOBVWsw8",
+    "url_thumbnail": "lesson_theweeknd.png"
+}

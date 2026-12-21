@@ -1,0 +1,349 @@
+{
+    "app": "real_guitar",
+    "id": 34,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 0,
+    "kit": 1,
+    "bpm": 158,
+    "name": "What's My Age Again?",
+    "notes": [
+        {
+            "time": 0,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 187,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 374,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 561,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 748,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 935,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 1122,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 1247,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 1434,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 1621,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 1808,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 1995,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 2182,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 2369,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 2556,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 2743,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 2930,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 3117,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 3304,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 3491,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 3678,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 3865,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 4052,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 4239,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 4426,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 4613,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 4800,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 4987,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 5174,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 5361,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 5548,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 5735,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 5922,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 6109,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 6296,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 6483,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 6670,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 6857,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 7044,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 7231,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 7418,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 7605,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 7792,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 7979,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 8166,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 8353,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 8540,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 8727,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 8914,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 9101,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 9288,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 9475,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 9662,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 9849,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 10036,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 10223,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 10410,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 10597,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 10784,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 10971,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 11158,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 11283,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 11470,
+            "note": 1,
+            "fret": 6
+        },
+        {
+            "time": 11657,
+            "note": 2,
+            "fret": 7
+        },
+        {
+            "time": 11844,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 13000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=40hYs63WO-A",
+    "url_thumbnail": "lesson_whatsmyageagain.png"
+}

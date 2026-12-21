@@ -1,0 +1,229 @@
+{
+    "app": "real_guitar",
+    "id": 5,
+    "date": "2024-01-01-00-00",
+    "difficulty": 1,
+    "genre": "#pop_edm#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 0,
+    "kit": 0,
+    "bpm": 75,
+    "name": "The Scientist",
+    "notes": [
+        {
+            "time": 0,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 400,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 800,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 1200,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 2000,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 3200,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 3600,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 4000,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 4400,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 5200,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 6000,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 6400,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 6800,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 7200,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 7600,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 8400,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 9200,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 9600,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 10400,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 10800,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 12800,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 13200,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 13600,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 14000,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 14800,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 15800,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 16000,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 16400,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 16800,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 17200,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 18000,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 19000,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 19200,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 19600,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 20000,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 20400,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 21200,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 22000,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 22400,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 23200,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 23600,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 23700,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=_2ifM_P1dNU",
+    "url_thumbnail": "lesson_thescientist.png"
+}

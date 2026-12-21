@@ -1,0 +1,204 @@
+{
+    "app": "real_guitar",
+    "id": 14,
+    "date": "2024-01-01-00-00",
+    "difficulty": 1,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 3,
+    "kit": 0,
+    "bpm": 80,
+    "name": "Misty Mountain",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 750,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 1500,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 3750,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 4500,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 5250,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 5625,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 6000,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 6750,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 7500,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 11250,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 12000,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 12750,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 13500,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 17250,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 18000,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 18750,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 19125,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 19500,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 23250,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 24000,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 25125,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 25500,
+            "note": 4,
+            "fret": 0
+        },
+        {
+            "time": 29250,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 30000,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 31125,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 31500,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 35250,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 36000,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 36750,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 37500,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 41250,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 41625,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 42000,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 42750,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 43500,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 43750,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=s-v7o9iSD7E",
+    "url_thumbnail": "lesson_mistymontain.png"
+}

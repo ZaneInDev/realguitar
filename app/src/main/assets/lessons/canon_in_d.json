@@ -1,0 +1,354 @@
+{
+    "app": "real_guitar",
+    "id": 28,
+    "date": "2024-01-01-00-00",
+    "difficulty": 4,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 0,
+    "kit": 0,
+    "bpm": 66,
+    "name": "Canon in D",
+    "notes": [
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 0,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 600,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 900,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 1200,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 1800,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 2100,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 2400,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 2400,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 2700,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 3000,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 3300,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 3600,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 3900,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 4200,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 4500,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 4800,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 4800,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 5400,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 5700,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 6000,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 6600,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 6900,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 7200,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 7200,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 7500,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 7800,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 8100,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 8400,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 8700,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 9000,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 9300,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 9600,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 9600,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 10200,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 10500,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 10800,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 11400,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 11700,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 12000,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 12000,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 12300,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 12600,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 12900,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 13200,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 13500,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 13800,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 14100,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 14400,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 14400,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 15000,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 15300,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 15600,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 16200,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 16500,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 16800,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 16800,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 17100,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 17400,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 17700,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 18000,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 18300,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 18600,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 18900,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 19200,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 19200,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 21000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=b30kWbkHjaU",
+    "url_thumbnail": "lesson_classic.png"
+}

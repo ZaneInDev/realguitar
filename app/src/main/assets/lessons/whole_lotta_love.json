@@ -1,0 +1,419 @@
+{
+    "app": "real_guitar",
+    "id": 60,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 88,
+    "name": "Whole Lotta Love",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 7
+        },
+        {
+            "time": 170,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 510,
+            "note": 6,
+            "fret": 7
+        },
+        {
+            "time": 680,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 1020,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 1020,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 1190,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 1360,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 1530,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 1700,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 1700,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 1870,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2040,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2210,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2380,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 2380,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 2550,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2720,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2890,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 3060,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 3060,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 3230,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 3400,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 3570,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 3740,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 3740,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 3910,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4080,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4250,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4420,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 4420,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 4590,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4760,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 4930,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 5100,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 5100,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 5270,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 5440,
+            "note": 6,
+            "fret": 7
+        },
+        {
+            "time": 5610,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 5950,
+            "note": 6,
+            "fret": 7
+        },
+        {
+            "time": 6120,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 6460,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 6460,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 6630,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 6800,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 6970,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7140,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 7140,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 7310,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7480,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7650,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7820,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 7820,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 7990,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 8160,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 8330,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 8500,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 8500,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 8670,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 8840,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 9010,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 9180,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 9180,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 9350,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 9520,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 9690,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 9860,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 9860,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 10030,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 10200,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 10370,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 10540,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 10540,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 10710,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 10880,
+            "note": 6,
+            "fret": 7
+        },
+        {
+            "time": 11050,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 11390,
+            "note": 6,
+            "fret": 7
+        },
+        {
+            "time": 11560,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 11730,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 11900,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=75H38_n90CQ",
+    "url_thumbnail": "lesson_ledzepplin.png"
+}

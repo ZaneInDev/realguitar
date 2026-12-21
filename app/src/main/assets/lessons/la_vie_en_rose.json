@@ -1,0 +1,424 @@
+{
+    "app": "real_guitar",
+    "id": 38,
+    "date": "2024-01-01-00-00",
+    "difficulty": 4,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 0,
+    "kit": 3,
+    "bpm": 54,
+    "name": "La Vie en Rose",
+    "notes": [
+        {
+            "time": 0,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 1111,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 1111,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 1851,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 2221,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 2221,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 2961,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 3331,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 3331,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 4071,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 4441,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 4441,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 5552,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 5552,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 6292,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 6662,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 6662,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7402,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 7772,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 7772,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 8512,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 8882,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 8882,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 9993,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 9993,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 10733,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 11103,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 11103,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 11843,
+            "note": 3,
+            "fret": 1
+        },
+        {
+            "time": 12213,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 12213,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 12953,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 13323,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 13323,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 14434,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 14434,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 15545,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 15545,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 16656,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 16656,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 17767,
+            "note": 1,
+            "fret": 7
+        },
+        {
+            "time": 17767,
+            "note": 6,
+            "fret": 7
+        },
+        {
+            "time": 18878,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 18878,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 19618,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 19988,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 19988,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 20728,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 21098,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 21098,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 21838,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 22208,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 22208,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 23319,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 23319,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 24059,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 24429,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 24429,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 25169,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 25539,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 25539,
+            "note": 3,
+            "fret": 1
+        },
+        {
+            "time": 26279,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 26649,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 26649,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 27760,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 27760,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 28500,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 28870,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 28870,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 29610,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 29980,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 29980,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 30720,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 31090,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 31090,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 32201,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 32201,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 33312,
+            "note": 1,
+            "fret": 0
+        },
+        {
+            "time": 33312,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 34000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=srKFUSNFXSk",
+    "url_thumbnail": "lesson_classic.png"
+}

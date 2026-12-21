@@ -1,0 +1,234 @@
+{
+    "app": "real_guitar",
+    "id": 27,
+    "date": "2024-01-01-00-00",
+    "difficulty": 1,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 132,
+    "name": "Satisfaction",
+    "notes": [
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 454,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 1135,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 1362,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 1589,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2497,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2724,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2951,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 3178,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 3405,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 3632,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 4086,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 4767,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 4994,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 5221,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 6129,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 6356,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 6583,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 6810,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 7037,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 7264,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 7718,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 8399,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 8626,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 8853,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 9761,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 9988,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 10215,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 10442,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 10669,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 10896,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 11350,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 12031,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 12258,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 12485,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 13393,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 13620,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 13847,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 14074,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 14301,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 14528,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 14982,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 14301,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=w4nET9UTvIo",
+    "url_thumbnail": "lesson_therollingstones.png"
+}

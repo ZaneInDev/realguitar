@@ -1,0 +1,324 @@
+{
+    "app": "real_guitar",
+    "id": 58,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 116,
+    "name": "Highway To Hell",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 0,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 258,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 258,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 516,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 516,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 2066,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 2066,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 2324,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 2324,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 2582,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 2582,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 4132,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 4132,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 4390,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 4390,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 4648,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 4648,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 5164,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 5164,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 5422,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 5422,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 5680,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 5680,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 6196,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 6196,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 6712,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 6712,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 6970,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 6970,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 8261,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 8261,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 8519,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 8519,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 8777,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 8777,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 10327,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 10327,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 10585,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 10585,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 10843,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 10843,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 12393,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 12393,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 12651,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 12651,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 12909,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 12909,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 13425,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 13425,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 13683,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 13683,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 13941,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 13941,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 14457,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 14457,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 14973,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 14973,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 15231,
+            "note": 6,
+            "fret": 5
+        },
+        {
+            "time": 15231,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 15489,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=uYeJUyjhOKQ",
+    "url_thumbnail": "lesson_acdc.png"
+}

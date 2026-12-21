@@ -1,0 +1,124 @@
+{
+    "app": "real_guitar",
+    "id": 66,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#pop_edm#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 2,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 116,
+    "name": "Sunshine Of Your Love",
+    "notes": [
+        {
+            "time": 0,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 258,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 516,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 774,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 1290,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 1806,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 2322,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 2838,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 3096,
+            "note": 5,
+            "fret": 8
+        },
+        {
+            "time": 3612,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4128,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 4386,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 4644,
+            "note": 3,
+            "fret": 5
+        },
+        {
+            "time": 4902,
+            "note": 3,
+            "fret": 7
+        },
+        {
+            "time": 5418,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 5934,
+            "note": 4,
+            "fret": 6
+        },
+        {
+            "time": 6450,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 6966,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 7224,
+            "note": 5,
+            "fret": 8
+        },
+        {
+            "time": 7740,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 8643,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=VMsLfIqQCzE",
+    "url_thumbnail": "lesson_ericclapton.png"
+}

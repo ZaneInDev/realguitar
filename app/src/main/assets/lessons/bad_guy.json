@@ -1,0 +1,269 @@
+{
+    "app": "real_guitar",
+    "id": 67,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#pop_edm#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 4,
+    "bpm": 135,
+    "name": "Bad Guy",
+    "notes": [
+        {
+            "time": 0,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 222,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 666,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 888,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 1110,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 1332,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 1554,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 1776,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 1998,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 2442,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 2664,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 2886,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 3108,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 3330,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 3552,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 3774,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 4218,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 4440,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 4662,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 4884,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 5106,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 5328,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 5550,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 5994,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 6216,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 6438,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 6660,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 6882,
+            "note": 3,
+            "fret": 3
+        },
+        {
+            "time": 7104,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 7326,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 7770,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 7992,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 8214,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 8436,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 8658,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 8880,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 9102,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 9546,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 9768,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 9990,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 10212,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 10434,
+            "note": 2,
+            "fret": 4
+        },
+        {
+            "time": 10656,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 10878,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 11322,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 11544,
+            "note": 1,
+            "fret": 2
+        },
+        {
+            "time": 11766,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 12210,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 13986,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 14100,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=t_k5yQQdaCE",
+    "url_thumbnail": "lesson_badguy.png"
+}

@@ -1,0 +1,314 @@
+{
+    "app": "real_guitar",
+    "id": 99,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 80,
+    "name": "Paranoid",
+    "notes": [
+        {
+            "time": 0,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 0,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 559,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 559,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 1118,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 1118,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 1491,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 1677,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 1863,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 2049,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 2235,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 2421,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 2607,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 2793,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 2979,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 2979,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 3538,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 3538,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 4097,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 4097,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 4470,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 4656,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 4842,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 5028,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 5214,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 5400,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 5586,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 5772,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 5958,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 5958,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 6517,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 6517,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 7076,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 7076,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 7449,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 7635,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 7821,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 8007,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 8193,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 8379,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 8565,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 8751,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 8937,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 8937,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 9496,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 9496,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 10055,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 10055,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 10428,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 10614,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 10800,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 10986,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 11172,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 11358,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 11544,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 11730,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 11916,
+            "note": 3,
+            "fret": 4
+        },
+        {
+            "time": 11916,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 12000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=EA_uhLpDb8k",
+    "url_thumbnail": "lesson_blacksabbath.png"
+}

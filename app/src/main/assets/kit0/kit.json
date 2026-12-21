@@ -1,0 +1,10 @@
+{
+    "kit" : {
+        "id" : 0,
+        "name" : "Acoustic",
+        "genre": "acoustic",
+        "picker_category": "acoustic",
+        "util_name" : "acoustic",
+        "is_power_chords" : false
+    }
+}

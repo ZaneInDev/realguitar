@@ -1,0 +1,369 @@
+{
+    "app": "real_guitar",
+    "id": 8,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#pop_edm#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 112,
+    "name": "Smooth Criminal",
+    "notes": [
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 535,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 668,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 801,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 934,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 1067,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 1200,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 1333,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 1600,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 2135,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 2268,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 2401,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 2668,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 3203,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 3336,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 3469,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 3736,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 4271,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 4806,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 4939,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 5072,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 5205,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 5338,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 5471,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 5604,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 5871,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 6406,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 6539,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 6672,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 6939,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 7474,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 7607,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 7740,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 8007,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 8542,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 9077,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 9210,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 9343,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 9476,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 9609,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 9742,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 9875,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 10142,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 10677,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 10810,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 10943,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 11210,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 11745,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 11878,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 12011,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 12278,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 12813,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 13348,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 13481,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 13614,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 13747,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 13880,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 14013,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 14146,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 14413,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 14948,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 15081,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 15214,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 15481,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 16016,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 16149,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 16282,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 16549,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 17084,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 18000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=TPwkMPVz-ws",
+    "url_thumbnail": "lesson_smoothcriminal.png"
+}

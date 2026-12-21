@@ -1,0 +1,399 @@
+{
+    "app": "real_guitar",
+    "id": 19,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 114,
+    "name": "The Number Of The Beast",
+    "notes": [
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 150,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 300,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 450,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 600,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 750,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 900,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 1050,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 1200,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 1350,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 1500,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 1650,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 1800,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 1950,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 2100,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2250,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2400,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 2550,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2700,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2850,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 3000,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 3150,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 3300,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 3450,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 3600,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 3750,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 3900,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4050,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 4200,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4350,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4500,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 4650,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4800,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4950,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 5100,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 5250,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 5400,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 5550,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 5700,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 5850,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 6000,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 6150,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 6300,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 6450,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 6600,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 6750,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 6900,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 7050,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 7200,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 7350,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 7500,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 7650,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 7800,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 7950,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 8100,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 8250,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 8400,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 8550,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 8700,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 8850,
+            "note": 4,
+            "fret": 5
+        },
+        {
+            "time": 9000,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 9150,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 9300,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 9450,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 9600,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 9750,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 9900,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 10050,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 10200,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 10350,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 10500,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 10650,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 10800,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 10950,
+            "note": 4,
+            "fret": 7
+        },
+        {
+            "time": 12150,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 12300,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=WdYpvq452cg",
+    "url_thumbnail": "lesson_ironmaiden.png"
+}

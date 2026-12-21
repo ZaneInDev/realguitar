@@ -1,0 +1,224 @@
+{
+    "app": "real_guitar",
+    "id": 49,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 4,
+    "bpm": 88,
+    "name": "Do I Wanna Know",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 170,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 340,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 680,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 2380,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 2550,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 2720,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 3060,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 3400,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 4420,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 4760,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 5780,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 6120,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 6290,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 6460,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 7820,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 7990,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 8160,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 8500,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 8840,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 10880,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 11050,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 11220,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 11560,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 13260,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 13430,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 13600,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 13940,
+            "note": 4,
+            "fret": 3
+        },
+        {
+            "time": 14280,
+            "note": 5,
+            "fret": 6
+        },
+        {
+            "time": 15300,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 15640,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 16660,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 17000,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 17170,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 17340,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 18700,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 18870,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 19040,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 19380,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 19720,
+            "note": 6,
+            "fret": 3
+        },
+        {
+            "time": 20000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=as0wVzpMy7M",
+    "url_thumbnail": "lesson_articmonkeys.png"
+}

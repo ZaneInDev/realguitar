@@ -1,0 +1,209 @@
+{
+    "app": "real_guitar",
+    "id": 4,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 86,
+    "name": "Nightmare",
+    "notes": [
+        {
+            "time": 0,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 464,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 696,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 1160,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 1392,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 1856,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 2088,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 2552,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 2784,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 3016,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 3248,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 3480,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 4176,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 4408,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 4640,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 4872,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 5104,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 5336,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 5568,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 6032,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 6264,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 6728,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 6960,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 7424,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 7656,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 8120,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 8352,
+            "note": 1,
+            "fret": 1
+        },
+        {
+            "time": 8584,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 8816,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 9048,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 9744,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 9976,
+            "note": 2,
+            "fret": 2
+        },
+        {
+            "time": 10208,
+            "note": 2,
+            "fret": 5
+        },
+        {
+            "time": 10440,
+            "note": 1,
+            "fret": 3
+        },
+        {
+            "time": 10672,
+            "note": 1,
+            "fret": 4
+        },
+        {
+            "time": 10904,
+            "note": 1,
+            "fret": 5
+        },
+        {
+            "time": 11136,
+            "note": 2,
+            "fret": 3
+        },
+        {
+            "time": 11500,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=rHQlNFR3TQs",
+    "url_thumbnail": "lesson_avengedsevenfold.png"
+}

@@ -1,0 +1,104 @@
+{
+    "app": "real_guitar",
+    "id": 54,
+    "date": "2024-01-01-00-00",
+    "difficulty": 2,
+    "genre": "#rock_blues#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 1,
+    "tune": 0,
+    "kit": 1,
+    "bpm": 96,
+    "name": "Californication",
+    "notes": [
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 312,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 624,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 936,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 2496,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 2808,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 3120,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 3432,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 4992,
+            "note": 5,
+            "fret": 0
+        },
+        {
+            "time": 5304,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 5616,
+            "note": 2,
+            "fret": 0
+        },
+        {
+            "time": 5928,
+            "note": 2,
+            "fret": 1
+        },
+        {
+            "time": 7488,
+            "note": 6,
+            "fret": 1
+        },
+        {
+            "time": 7800,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 8112,
+            "note": 3,
+            "fret": 0
+        },
+        {
+            "time": 8424,
+            "note": 3,
+            "fret": 2
+        },
+        {
+            "time": 9984,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=Ubph8-46J_4",
+    "url_thumbnail": "lesson_redhot.png"
+}

@@ -1,0 +1,189 @@
+{
+    "app": "real_guitar",
+    "id": 48,
+    "date": "2024-01-01-00-00",
+    "difficulty": 1,
+    "genre": "#pop_edm#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 2,
+    "bpm": 99,
+    "name": "The Kids Aren't Alright",
+    "notes": [
+        {
+            "time": 0,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 909,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 1212,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 1818,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 2424,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 3333,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 3636,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 4242,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 4848,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 5454,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 6060,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 6666,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 7272,
+            "note": 4,
+            "fret": 1
+        },
+        {
+            "time": 7878,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 8484,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 9090,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 9696,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 10605,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 10908,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 11514,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 12120,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 13029,
+            "note": 6,
+            "fret": 2
+        },
+        {
+            "time": 13332,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 13938,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 14544,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 15150,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 15756,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 16362,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 16968,
+            "note": 4,
+            "fret": 1
+        },
+        {
+            "time": 17574,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 18180,
+            "note": 5,
+            "fret": 3
+        },
+        {
+            "time": 18786,
+            "note": 5,
+            "fret": 4
+        },
+        {
+            "time": 19392,
+            "note": 5,
+            "fret": 1
+        },
+        {
+            "time": 19400,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=7k7Wh2G3UGA",
+    "url_thumbnail": "lesson_theoffspring.png"
+}

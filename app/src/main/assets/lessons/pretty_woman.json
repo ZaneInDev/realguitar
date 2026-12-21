@@ -1,0 +1,239 @@
+{
+    "app": "real_guitar",
+    "id": 25,
+    "date": "2024-01-01-00-00",
+    "difficulty": 3,
+    "genre": "#classical_soundtrack#null#null",
+    "genreOne": "null",
+    "genreThree": "null",
+    "genreTwo": "null",
+    "letRing": 0,
+    "tune": 0,
+    "kit": 0,
+    "bpm": 127,
+    "name": "Pretty Woman",
+    "notes": [
+        {
+            "time": 0,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 236,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 472,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 708,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 944,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 2832,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 3068,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 3304,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 3540,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 3776,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 5664,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 5900,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 6136,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 6372,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 6608,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 6844,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 7080,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 7316,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 7552,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 7788,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 8024,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 8260,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 8496,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 8732,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 8968,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 9204,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 9440,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 9676,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 9912,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 10148,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 10384,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 10620,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 10856,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 11092,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 11328,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 11564,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 11800,
+            "note": 6,
+            "fret": 4
+        },
+        {
+            "time": 12036,
+            "note": 5,
+            "fret": 2
+        },
+        {
+            "time": 12272,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 12508,
+            "note": 4,
+            "fret": 4
+        },
+        {
+            "time": 12744,
+            "note": 4,
+            "fret": 2
+        },
+        {
+            "time": 12980,
+            "note": 5,
+            "fret": 5
+        },
+        {
+            "time": 13216,
+            "note": 6,
+            "fret": 0
+        },
+        {
+            "time": 14000,
+            "note": 0,
+            "fret": 0
+        }
+    ],
+    "url_youtube": "https://www.youtube.com/watch?v=JiTCLAH0xLU",
+    "url_thumbnail": "lesson_prettywoman.png"
+}
